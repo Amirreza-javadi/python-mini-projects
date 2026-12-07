@@ -1,5 +1,5 @@
 AI Chatbot with Context Management
-
+(The numbers used in the project are fully adjustable.)
 A command-line AI chatbot built with Python and Groq API. It supports streaming responses, conversation history, automatic message summarization, and token usage tracking.
 
 Features
