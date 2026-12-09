@@ -1,6 +1,7 @@
 # Personal files
 /chat_bot.py
 /test.py
+/sentiment_analysis.py
 
 # Environment variables
 .env
