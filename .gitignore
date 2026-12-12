@@ -2,6 +2,7 @@
 /chat_bot.py
 /test.py
 /sentiment_analysis.py
+/embedding.py
 
 # Environment variables
 .env
