@@ -5,6 +5,8 @@
 /embedding.py
 /rag.py
 /symptoms.pdf
+/agent.py
+/understanding_llms_and_rag.pdf
 
 # Environment variables
 .env
